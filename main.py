@@ -445,7 +445,7 @@ STATS = [
 
 TIMELINE = ("00:05 China tunnel fire \u00b7 08:00 Gambia polls open \u00b7 "
             "10:43 AP: Reko Diq attack \u00b7 12:30 Chelsea\u2013Liverpool \u00b7 "
-            "13:24 EU on Russia strikes \u00b7 17:00 Gambia polls close \u00b7 "
+            "13:24 EU: Russia strikes \u00b7 17:00 Gambia polls close \u00b7 "
             "19:00 Fort Hood set")
 
 LEAD_BODY = ("Militants stormed Barrick\u2019s copper-gold camp in Balochistan; "
@@ -711,7 +711,7 @@ def draw(cv):
         s = str(n)
         cv.text(px - cv.tw(s, "b", 8) // 2, py + 3, s, "b", 8, WHITE)
     cv.text(MX, 952, "Red pins 1\u201313 = drawn scenes; grey dots = also-on.",
-            "r", 8, GRAY)
+            "r", 9, GRAY)
     # also-on columns
     col1x, col2x = 358, 688
     colw2 = 316
@@ -721,17 +721,17 @@ def draw(cv):
         else:
             cx, ry = col2x, 814 + (i - 14) * 10
         num = str(14 + i)
-        cv.text(cx, ry + 8, num, "b", 8, RED)
-        nx = cx + cv.tw(num, "b", 8) + 4
-        sw = cv.tw(src, "r", 8)
+        cv.text(cx, ry + 8, num, "b", 9, RED)
+        nx = cx + cv.tw(num, "b", 9) + 4
+        sw = cv.tw(src, "r", 9)
         maxw = colw2 - (nx - cx) - sw - 6
         t = title
-        while t and cv.tw(t, "r", 8) > maxw:
+        while t and cv.tw(t, "r", 9) > maxw:
             t = t[:-1]
         if t != title:
             t = t[:-2].rstrip() + "\u2026"
-        cv.text(nx, ry + 8, t, "r", 8, INK)
-        cv.text(cx + colw2 - sw, ry + 8, src, "r", 8, GRAY)
+        cv.text(nx, ry + 8, t, "r", 9, INK)
+        cv.text(cx + colw2 - sw, ry + 8, src, "r", 9, GRAY)
 
     # date check
     dy = 960
