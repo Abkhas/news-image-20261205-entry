@@ -656,7 +656,7 @@ def draw(cv):
     tx = MX + 414
     cv.text(tx, ly + 20, "LEAD \u00b7 PAKISTAN \u00b7 REKO DIQ", "b", 11, RED)
     cv.text(tx, ly + 50, "REKO DIQ SIEGE ENDS \u2014", "b", 26, INK)
-    cv.text(tx, ly + 78, "1,000+ RESCUED, 8 KILLED", "b", 26, INK)
+    cv.text(tx, ly + 78, "8 HOSTAGES MURDERED, 1,000+ FREED", "b", 26, INK)
     cv.block(tx, ly + 86, LEAD_BODY, "r", 11, 582, 13, INK, maxlines=3)
     chipw = cv.chip(tx, ly + 126, "CONFIRMED", GREEN)
     cv.text(tx + chipw + 8, ly + 135, "AP \u00b7 CNN \u00b7 BBC \u2014 ISPR, 5 Dec",
