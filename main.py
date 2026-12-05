@@ -41,6 +41,8 @@ def atlas_pixels():
     global ATLAS
     if ATLAS is None:
         ATLAS = zlib.decompress(base64.b64decode(ATLAS_B64))
+        if len(ATLAS) != ATLAS_W * ATLAS_H:
+            raise ValueError("font atlas size mismatch: got %d bytes, expected %d" % (len(ATLAS), ATLAS_W * ATLAS_H))
     return ATLAS
 
 
